@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  
+  --color-canvas: #FAFAFA;
+  --color-sage: #87A98A;
+  --color-terracotta: #CD7F67;
+
+  --font-sans: 'Inter', 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-canvas);
+  color: var(--color-slate-900);
+}
+
+.react-flow__node {
+  border-radius: 6px;
+}
+
+/* Custom Node Base Styles for react flow */
+.node-card {
+  @apply bg-white border border-slate-200 rounded-md shadow-sm;
+  transition: all 0.2s ease;
+}
+
+.node-card.selected {
+  @apply border-slate-500 shadow-md ring-1 ring-slate-500;
+}
